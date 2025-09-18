@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaBank</title>
+  <link rel="stylesheet" href="../estilos/estilos.css">
+</head>
+<body>
+  <!-- Barra superior con logo -->
+  <header class="header">
+    <div class="logo-container">
+      <img src="../imagenes/Gemini_Generated_Image_pmcaapmcaapmcaap.png" alt="Logo del banco" class="logo">
+    </div>
+  </header>
+
+  <!-- Contenedor principal -->
+  <div class="container">
+    <h1>Cajero Automático</h1>
+
+    <!-- Menú principal -->
+    <div id="menu-primario">
+      <button id="btn-iniciar">Iniciar Sesión</button>
+      <button id="btn-crear">Crear Usuario</button>
+      <button id="btn-salir">Salir</button>
+    </div>
+
+    <!-- formulario para inicio de sesión -->
+    <div id="formulario-inicio" style="display: none;">
+      <h3>Inicio de Sesión</h3>
+      <input type="text" id="in-usuario" placeholder="Usuario"><br><br>
+      <input type="password" id="in-contraseña" placeholder="Contraseña"><br><br>
+      <button id="btn-ent">Entrar</button>
+      <button id="btn-can">Cancelar</button>
+    </div>
+
+    <!-- formulario para crear usuario -->
+    <div id="formulario-crear" style="display: none;">
+      <h3>Crear Usuario</h3>
+      <input type="text" id="nuevo-usuario" placeholder="Nuevo usuario"><br><br>
+      <input type="password" id="nueva-contraseña" placeholder="Nueva contraseña"><br><br>
+      <button id="btn-guardar-usuario">Guardar</button>
+      <button id="btn-can-crear">Cancelar</button>
+    </div>
+
+    <!-- Menú secundario -->
+    <div id="menu-segundario" style="display: none;">
+      <button id="btn-saldo">Consultar saldo</button>
+      <button id="btn-retirar">Retirar dinero</button>
+      <button id="btn-transferir">Transferir</button>
+      <button id="btn-consignar">Consignar</button>
+      <button id="btn-movimientos">Consultar movimientos</button>
+      <button id="btn-cambiar">Cambiar contraseña</button>
+      <button id="btn-cerrar-sesion">Cerrar sesión</button>
+    </div>
+
+    <!-- Formulario de Retiro -->
+    <div id="form-retiro" style="display: none;">
+      <h3>Retirar dinero</h3>
+      <input type="number" id="monto-retiro" placeholder="Monto a retirar"><br><br>
+      <button id="btn-confirmar-retiro">Confirmar</button>
+      <button id="btn-cancelar-retiro">Cancelar</button>
+    </div>
+
+    <!-- Formulario de Consignación -->
+    <div id="form-consignar" style="display: none;">
+      <h3>Consignar dinero</h3>
+      <input type="number" id="monto-consignar" placeholder="Monto a consignar"><br><br>
+      <button id="btn-confirmar-consignar">Confirmar</button>
+      <button id="btn-cancelar-consignar">Cancelar</button>
+    </div>
+
+    <!-- Formulario de Transferencia -->
+    <div id="form-transferir" style="display: none;">
+      <h3>Transferir dinero</h3>
+      <input type="text" id="usuario-destino" placeholder="Usuario destino"><br><br>
+      <input type="number" id="monto-transferir" placeholder="Monto a transferir"><br><br>
+      <button id="btn-confirmar-transferir">Confirmar</button>
+      <button id="btn-cancelar-transferir">Cancelar</button>
+    </div>
+
+    <!-- Formulario de Cambio de Contraseña -->
+    <div id="form-cambiar" style="display: none;">
+      <h3>Cambiar contraseña</h3>
+      <input type="password" id="contraseña-actual" placeholder="Contraseña actual"><br><br>
+      <input type="password" id="nueva-contraseña2" placeholder="Nueva contraseña"><br><br>
+      <button id="btn-confirmar-cambio">Confirmar</button>
+      <button id="btn-cancelar-cambio">Cancelar</button>
+    </div>
+
+    <!-- Área de salida -->
+    <div id="salida"></div>
+  </div>
+
+  <script type="module" src="../js/madre.js"></script>
+</body>
+</html>
